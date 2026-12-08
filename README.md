@@ -1,6 +1,6 @@
 # EDF thrust-vector control testbed
 
-The R4 simulation uses one EDF and four control vanes. [Simulation, results and 3D playback](simulation/r4/README.md) include the 5 m climb, 8 s hover and landing study.
+The R4 simulation uses one EDF and four control vanes. [Simulation, results and 3D playback](simulation/r4/README.md) include the 5 m climb, 8 s hover, and landing study.
 
 The September planning documents follow below.
 
@@ -11,15 +11,12 @@ vehicle. It is an EDF "rocket": an electric ducted fan in a servo-driven two-axi
 Pixhawk 6C flight controller. The same rocket is used in two ways:
 
 - bolted into a **test stand** that lets it tilt about an adjustable pivot (the testbed, used for
-  identification, tuning and the controller comparison);
+  identification, tuning, and the controller comparison);
 - flown **outdoors**, first in a tethered hover (committed), then in a free hover and landing
   (stretch goal).
 
-Target: a working demo at the expo in roughly three months (from mid-September 2026), with the
-rocket running live on its stand and video of the outdoor tests. A student-conference paper is
-secondary.
 
-Starting-point design: BB Projects, "SpaceX inspired EDF rocket"
+Starting-point design: BB Projects, "SpaceX-inspired EDF rocket"
 (https://bbprojects.technology/blogs/projects/spacex-inspired-edf-rocket).
 
 ## Layout
@@ -75,18 +72,7 @@ edf-gimbal-testbed/
 - Before the EDF gap statement goes into a paper: check whether EPFL (Linsen 2022) or
   QuadRocket (Santos 2026) have since released code.
 
-## Rebuilding the BOM files
 
-```bash
-python bom/build_bom.py 14 504
-```
-
-Arguments are font size in half-points (14 = 7 pt) and page margin in twips (504 = 0.35 in).
-Output goes to `%TEMP%\bom_out\` (a short path — the build failed on long paths), then copy the
-three `.docx` files back into `bom/`. Check the one-page fit with
-`powershell -File bom/check_pages.ps1 <absolute path to docx>`.
-
-Python dependencies used by the tooling: `defusedxml`, `lxml`, `pypdf`, `pyyaml`.
 
 ## R4 CAD deliverables
 
